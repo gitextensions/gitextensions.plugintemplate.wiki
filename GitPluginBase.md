@@ -4,12 +4,12 @@
 
 #### `public string Description { get; protected set; }`
 
-Currently unused.
+Name of the plugin, as it appears in Git Extensions' `Plugins` menu.
 ***
 
 #### `public string Name { get; protected set; }`
 
-Name of the plugin, as it appears in Git Extensions' `Plugins` menu.
+Name of the plugin, as it is used in `gitextensions.settings` file.
 ***
 
 #### `public Image Icon { get; protected set; }`
