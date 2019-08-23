@@ -44,6 +44,10 @@ For internal use. Should normally not be used.
 #### `public abstract bool Execute(GitUIEventArgs args);`
 
 Is called when the plugin's name is clicked in Git Extensions' `Plugins` menu.
+
+Must return `true` if the revision grid should be refreshed after the execution of the plugin. `false`, otherwise.
+
+Help: You could call `args.GitUICommands.StartSettingsDialog(this);` in this method to open the setting page of the plugin.
 ***
 
 #### `public virtual IEnumerable<ISetting> GetSettings();`
